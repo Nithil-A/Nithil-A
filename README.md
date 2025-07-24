@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there, I'm Nithil-A! 👋
 
-<!--
-**Nithil-A/Nithil-A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 MERN Stack Developer | 3+ Years of Building Web Magic
 
-Here are some ideas to get you started:
+I'm a passionate developer who blends creativity with code to build scalable, high-performance web applications. With over three years of hands-on experience in the **MERN stack**, I focus on clean, maintainable solutions and love modern development practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Toolbox
+
+- **Languages:** JavaScript, TypeScript  
+- **Backend:** Node.js, Express.js, REST APIs, GraphQL  
+- **Frontend:** React.js, HTML, CSS, SCSS, Tailwind CSS  
+- **Databases:** MongoDB, PostgreSQL  
+- **Testing:** Jest, React Testing Library (RTL)  
+- **DevOps:** Git, CI/CD  
+
+---
+
+## 😄 About Me
+
+- Dedicated, honest, and believe knowledge is true power.
+- Always up for a laugh—because coding is more fun when you enjoy the journey.
+- Traveling is my way to recharge and get inspired. 🌍✈️
+
+---
+
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nithil-a-)
+
+---
+
+> “Travel, code, make money, learn, repeat.” — That’s my motto!
